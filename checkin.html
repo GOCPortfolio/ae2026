@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Guest check-in</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="checkin" class="ci-body">
+<main class="ci">
+  <p class="eyebrow ci-eye" data-cfg="couple.hashtag"></p>
+  <h1 class="ci-title">Guest check-in</h1>
+  <p class="ci-sub">For the wedding team only. Scan a guest's QR pass with the phone camera, or type the code.</p>
+  <div class="field"><label for="ciKey">Staff key</label><input id="ciKey" type="password" autocomplete="off"></div>
+  <div class="field"><label for="ciCode">Guest pass code</label><input id="ciCode" type="text" autocapitalize="characters" autocomplete="off" placeholder="AU27-XXXX-XXXX"></div>
+  <div class="ci-actions">
+    <button class="btn btn-main" id="ciLookup" type="button">Look up guest</button>
+    <button class="btn btn-ghost-dk" id="ciScan" type="button" hidden>Scan with camera</button>
+  </div>
+  <video id="ciVideo" class="ci-video" playsinline muted hidden></video>
+  <div id="ciResult" class="ci-result" aria-live="polite"></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
