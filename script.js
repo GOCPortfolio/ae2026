@@ -118,8 +118,8 @@ const CONFIG = {
   },
 
   gifts: {
-    message: "Your love and presence are the greatest gifts we could ask for. If you would like to bless us further, you may do so below.",
-    pending: "Our account details will be shared here soon.",
+    message: "Your love and presence are the greatest gifts we could ask for.",
+    pending: "",
     bank: { bank: "", accountName: "", accountNumber: "" }   // fill all three to show the bank card
   },
 
