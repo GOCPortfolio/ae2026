@@ -51,16 +51,18 @@ const CONFIG = {
         "Coming from Abakaliki: drop at Ukwu Achi, take a bike to Nwekeisi Offia and ask for Ngwuta Nworieghu compound."
       ] },
     { label: "Reception",
-      name: "Venue to be announced",
-      sub: "",
+      name: "Ngwuta Nworieghu Compound",
+      sub: "Nweke Isi Offia Village",
       time: "",
-      mapQuery: "",          // fill in when confirmed: the buttons appear automatically
+      mapQuery: "Nwekeisi Offia, Ebonyi State, Nigeria",   // same compound as the ceremony. CHECK: keep in step with venues[0]
       mapsUrl: "",
-      tbc: "Reception details will be shared soon.",
+      tbc: "The reception will take place at the same compound.",
       directions: [] }
   ],
 
   fatherOfTheDay: { names: "", role: "" },   // leave names "" to hide this section
+
+  chairman: { names: "", role: "Chairman of Ceremony", pending: "To be announced" },   // fill names when confirmed
 
   story: {
     intro: "Every love story is beautiful. Ours began on social media.",
@@ -501,6 +503,9 @@ function renderStatic() {
   // father
   const f = C.fatherOfTheDay;
   if (f && f.names) { $('#father').hidden = false; $('#fatherNames').textContent = f.names; $('#fatherRole').textContent = f.role || ''; }
+  // chairman of ceremony
+  const ch = C.chairman;
+  if (ch) { $('#chairmanTitle').textContent = ch.role || 'Chairman of Ceremony'; $('#chairmanNames').textContent = ch.names || ch.pending || 'To be announced'; $('#chairman').classList.toggle('is-tbc', !ch.names); }
   // story
   $('#timeline').innerHTML = C.story.moments.map(m => `<li class="moment reveal"><figure><img src="${esc(m.photo)}" alt="${esc(m.alt)}" width="${m.w}" height="${m.h}" loading="lazy" decoding="async"></figure><p class="m-label">${esc(m.label)}</p><h3 class="m-title">${esc(m.title)}</h3><p class="m-text">${esc(m.text)}</p></li>`).join('');
   // toast

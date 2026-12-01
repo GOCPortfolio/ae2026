@@ -142,6 +142,7 @@ a{color:inherit}
 .v-actions{display:flex;flex-direction:column;gap:10px;margin-top:18px}
 .v-tbc{font-style:italic;color:var(--ink-soft)}
 .father-names{font-family:var(--font-head);font-size:22px;letter-spacing:.1em;text-transform:uppercase;margin:4px 0 0;color:var(--main)}
+#chairman.is-tbc .father-names{font-family:var(--font-body,inherit);font-style:italic;text-transform:none;letter-spacing:.04em;color:var(--ink-soft);font-size:18px}
 .father-role{font-style:italic;margin:2px 0 0;color:var(--ink-soft)}
 
 /* ===== Story ===== */
@@ -240,6 +241,7 @@ a{color:inherit}
 .f-body{padding:2px 4px 20px}
 .f-body p{margin:0 0 10px}
 .f-body a{color:var(--accent-dk);font-weight:600}
+.f-body a.btn{color:#fff;font-weight:600}
 .f-body .swatches{justify-content:flex-start;margin:12px 0 4px}
 .f-cta{font-style:italic;color:var(--main)}
 

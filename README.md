@@ -19,9 +19,10 @@ Open `script.js` and search for these.
 
 1. **Hosting address** (4 places in `index.html`): search for `YOUR-SITE-ADDRESS` and replace every one with your real address, ending with `/`. Example: `https://yourname.github.io/wedding/`. Until you do, WhatsApp will not show the envelope picture.
 2. **Ceremony map pin**: `venues[0].mapQuery` is a best guess. Paste the exact address text from Google Maps, or paste a full Google Maps link into `mapsUrl`.
-3. **Reception**: fill `venues[1]` (name and `mapQuery`). The map buttons appear by themselves.
+3. **Reception**: now set to the same compound as the ceremony (`venues[1]`). Add a `time` if you want one shown.
 4. **Bank details**: `gifts.bank` (bank, account name, account number). The bank card is hidden until the account number is filled.
 5. **Father of the Day**: `fatherOfTheDay.names` (and role). Hidden while empty.
+   **Chairman of Ceremony**: `chairman.names`. Shows "To be announced" until filled.
 6. **Story intro and closing line**: `story.intro` and `story.closing` are short drafts. Replace with your own words.
 7. **G.O.C WhatsApp**: set to 2348027134537 (FAQ button and the vendor row).
 8. **RSVP endpoint**: already set in `rsvp.endpoint`; redeploy a New version after any script change (section 4).
